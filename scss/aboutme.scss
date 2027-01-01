@@ -1,0 +1,106 @@
+
+// IMPORT PARTIALS
+
+@import "variables";
+@import "header";
+@import "footer";
+
+// GLOBAL STYLES
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+
+    margin: 0;
+    font-family: $main-font;
+    background-color: $background-color;
+    color: $text-color;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+}
+
+main {
+    flex: 1;
+    padding: $spacing-medium;
+}
+
+// ABOUT ME PAGE
+
+.about-section {
+
+    max-width: 600px;
+    margin: 0 auto;
+    padding: $spacing-medium 0;
+    text-align: center;
+
+    h1 {
+
+        font-size: 36px;
+        color: $primary-color;
+        margin-bottom: 25px;
+
+    }
+
+    img {
+
+        width: 180px;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 5px solid $accent-color;
+
+    }
+
+    h2 {
+
+        color: $primary-color;
+        font-size: 24px;
+        margin-top: 25px;
+
+    }
+
+    p {
+
+        font-size: 16px;
+        line-height: 1.7;
+
+    }
+
+    ul {
+
+        list-style: none;
+        padding: 0;
+
+        li {
+
+            background-color: $white;
+            margin: 10px 0;
+            padding: 12px;
+            border-radius: $border-radius;
+
+        }
+
+    }
+
+    .button {
+
+        display: inline-block;
+        background-color: $primary-color;
+        color: $white;
+        padding: 12px 25px;
+        border-radius: $border-radius;
+        text-decoration: none;
+        margin-top: 15px;
+
+        &:hover {
+            background-color: $secondary-color;
+        }
+
+    }
+
+}
